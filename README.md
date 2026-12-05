@@ -1,6 +1,6 @@
 # McGrath Worldwide
 Node.js 18+; npm install; copy .env.example to .env; npm start; open http://localhost:3000.
-O destinatário está fixado no servidor: leslie.masters@mcgrathworldwide.com. Configure as credenciais SMTP reais no .env (não publicar). Sem credenciais o servidor devolve erro, nunca simula envio. Traduções estáticas em public/translations.js; inglês inicial em cada carregamento. A brochura original em inglês está disponível em assets. Conteúdo editorial condensado, não transcrição integral. Validar traduções e alegações comerciais antes de publicar. Vídeo local em loop, sem som, sem controlo de pausa. 
+O destinatário será fixado no servidor: contacto@mcgrathworldwide.com. Configure as credenciais SMTP reais no .env (não publicar). Sem credenciais o servidor devolve erro, nunca simula envio. Traduções estáticas em public/translations.js; inglês inicial em cada carregamento. A brochura original em inglês está disponível em assets. Conteúdo editorial condensado, não transcrição integral. Validar traduções e alegações comerciais antes de publicar. Vídeo local em loop, sem som, sem controlo de pausa. 
 
 V4: logomarca SVG extraída dos contornos originais da brochura, favicon SVG/ICO com símbolo institucional, menu na ordem das secções e botões com raio de 5 px.
 
