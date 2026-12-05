@@ -8,5 +8,5 @@ V5: menu com seis links, Our Team após About us, título Our Team e espaçament
 
 V6: campos e painéis de clientes com borda metálica de 1 px e raio de 5 px; sombras suaves nos clientes, equipa e valores; valores separados e centrados; título e menu Our team. Dependências instaláveis via npm install.
 
-## Premium V8
+## Premium
 Performance excellence: original Hero image, cropped via CSS with a separate text area and responsive fade. Focused programs: English fourth title split into two lines. Contact: updated illustrative architectural image with integrated metallic signage; generated image, not a photograph of actual McGrath premises. The header retains the original SVG logo. Browser visual and SMTP delivery tests remain pending.
