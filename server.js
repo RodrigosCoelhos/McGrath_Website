@@ -40,11 +40,9 @@ app.post("/api/contact", limit, async (req, res) => {
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, SMTP_FROM, SMTP_SECURE } =
     process.env;
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS)
-    return res
-      .status(503)
-      .json({
-        error: "O envio de email ainda não está configurado no servidor.",
-      });
+    return res.status(503).json({
+      error: "O envio de email ainda não está configurado no servidor.",
+    });
   try {
     const transport = nodemailer.createTransport({
       host: SMTP_HOST,
@@ -54,7 +52,7 @@ app.post("/api/contact", limit, async (req, res) => {
     });
     await transport.sendMail({
       from: SMTP_FROM || SMTP_USER,
-      to: "leslie.masters@mcgrathworldwide.com",
+      to: "leads@mcgrathworldwide.com",
       replyTo: email,
       subject: "Website McGrath — Contacto de " + name.replace(/[\r\n]/g, " "),
       text: `Name: ${name}\nEmail: ${email}\nCompany: ${company}\nPhone: ${phone}\nBest time to call: ${time || "Any Time"}\n\nMessage:\n${message}`,

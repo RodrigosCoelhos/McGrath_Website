@@ -68,13 +68,13 @@ footer{align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid #55585C;p
 
 /* Premium V8 — editorial image and architectural signage */
 #performance{position:relative;overflow:hidden;background:#fff;isolation:isolate}
-#performance .wrap{position:relative;z-index:1}
+#performance .wrap{z-index:1}
 #performance h2,#performance .performance-copy{max-width:49%;position:relative;z-index:2}
-#performance .performance-photo{position:absolute;z-index:0;top:-115px;bottom:-115px;left:52%;right:min(0px,calc((1440px - 100vw)/2));background:url('assets/hero.jpeg') 43% center/cover no-repeat;mask-image:linear-gradient(to right,transparent 0%,#000 34%);pointer-events:none}
+#performance .performance-photo{position:absolute;z-index:0;top:0;bottom:0;left:52%;right:0;background:url('assets/hero.jpeg') 43% center/cover no-repeat;mask-image:linear-gradient(to right,transparent 0%,#000 34%);pointer-events:none}
 #programs .cards article:nth-child(4) h3 span{display:block;white-space:nowrap}
 #programs .cards article:nth-child(4) h3:has(span){font-size:clamp(.95rem,1.35vw,1.35rem)}
 #contact .contact-building{background-position:76% center}
-@media(max-width:900px){#performance .performance-photo{position:relative;top:auto;bottom:auto;left:auto;right:auto;height:clamp(240px,55vw,420px);margin:28px -7vw -115px;mask-image:linear-gradient(to bottom,transparent,#000 22%);background-position:43% center}#performance h2,#performance .performance-copy{max-width:100%}}
+@media(max-width:900px){#performance .wrap{position:relative}#performance .performance-photo{position:relative;top:auto;bottom:auto;left:auto;right:auto;height:clamp(240px,55vw,420px);margin:28px -7vw -115px;mask-image:linear-gradient(to bottom,transparent,#000 22%);background-position:43% center}#performance h2,#performance .performance-copy{max-width:100%}}
 @media(max-width:600px){#performance .performance-photo{margin:28px -6vw -65px}}
 
 /* V10 — requested team, values and approach updates */
@@ -103,14 +103,5 @@ footer{align-items:center;gap:24px;flex-wrap:wrap;border-top:1px solid #55585C;p
 /* V14: complete, compact case study covers */
 .case-track{align-items:flex-start}.case-track .case-card{flex:0 0 clamp(130px,17%,185px);width:auto;height:auto;line-height:1.4}.case-track .case-card img{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}.case-track .case-card span{font-size:11px;line-height:1.4;white-space:normal}@media(max-width:600px){.case-track .case-card{flex-basis:clamp(115px,55%,160px)}}
 
-/* V15: approach typography and responsive header only */
-#approach .cards h3{width:100%;min-width:0;overflow-wrap:normal;word-break:normal;hyphens:none;line-height:1.3}
-#header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;padding:12px 4%;align-items:center}
-#header .logo{width:clamp(100px,13vw,145px)}
-#header #nav{width:auto;min-width:0;order:0;justify-content:center;gap:6px clamp(8px,1vw,16px)}
-#header #nav a{font-size:clamp(10px,1vw,11px);white-space:nowrap;letter-spacing:.04em}
-#header #flags{grid-column:1/-1;justify-content:flex-end;gap:4px}
-#header #flags button{padding:4px}
-@media(min-width:1500px){#header{grid-template-columns:auto minmax(0,1fr) auto}#header #flags{grid-column:auto}}
-@media(max-width:900px){#header{grid-template-columns:auto minmax(0,1fr);gap:6px 12px;padding:8px 4%}#header #flags{grid-column:2;grid-row:1;justify-content:flex-end}#header #nav{grid-column:1/-1;grid-row:2;justify-content:center;gap:4px 12px}#header #nav a{font-size:11px}#header #flags img{width:18px}}
-@media(max-width:480px){#header{grid-template-columns:1fr;gap:6px}#header>a{justify-self:center}#header #flags{grid-column:1;grid-row:2;justify-content:center}#header #nav{grid-column:1;grid-row:3;gap:3px 10px}#header #nav a{font-size:10px}#header #flags button{padding:3px}}
+/* Align the final team portrait with the other headshots. */
+#team .team-grid img[src="assets/staff-7.png"]{object-position:center 39%}
